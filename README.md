@@ -24,14 +24,14 @@ Name, phone, doctor, appointment date and status
 
 **Run it**
 
-``bash
-git clone https://github.com/caroworkhub-cell/appointment_tracker_API.git
+`bash
+git clone https://github.com/caroworkhub-cell/appointment_tracker_API.git`
 
-cd appointment_tracker_API
+`cd appointment_tracker_API`
 
-pip install -r requirements.txt
+`pip install -r requirements.txt`
 
-uvicorn main:app --reload``
+`uvicorn main:app --reload``
 
 Then open http://127.0.0.1:8000/docs to try the endpoints.
 
