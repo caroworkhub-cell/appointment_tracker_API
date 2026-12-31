@@ -15,6 +15,7 @@ Name, phone, doctor, appointment date and status
 **Endpoints**
 
 | Method	| Path | Action |
+| --- | --- | ---|
 |POST	| /patients	| Add a record |
 |GET | /patients/	| List all records |
 |GET |	/patients/{id} | View one record |
